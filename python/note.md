@@ -42,3 +42,8 @@ full_name = first_name + " " + last_name
 - 使用函数str()避免类型错误
 
 函数str()将非字符串值表示为字符串
+
+
+
+## 三、列表
+
